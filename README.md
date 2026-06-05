@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, welcome to my github profile.
+
+I'm a student who is currently studying in the computer science branch of the university of Strasbourg.
+I like programming with C and C++ and i would like to learn new similar system programming languages.
+
+I am learning C in university and learning C++ by myself with https://www.learncpp.com/, i'm currently at the end of chapter 20.
+
 
 <!--
 **bowserdawg/bowserdawg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
